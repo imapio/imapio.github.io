@@ -29,7 +29,7 @@ jobs:
           repository: imapio/webmail
           ref: main
           path: webmail
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
         with:
           package_json_file: site/landing/package.json
       - uses: actions/setup-node@v4
