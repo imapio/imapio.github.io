@@ -50,7 +50,7 @@ jobs:
           cp -r site/landing/dist/. out/
           mkdir -p out/docs
           cp -r site/docs/dist/. out/docs/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: out
 
